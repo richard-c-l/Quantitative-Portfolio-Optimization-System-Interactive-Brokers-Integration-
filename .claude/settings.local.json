@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(python:*)",
+      "Bash(PYTHONPATH=. python:*)",
+      "Bash(PYTHONPATH=/Users/richard/quant_system/quant_systemv2 python:*)",
+      "Bash(PYTHONPATH=/Users/richard/quant_system/quant_systemv2 python3:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}

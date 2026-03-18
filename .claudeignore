@@ -1,0 +1,17 @@
+# 1. The Data Basement (STRICT IGNORE)
+data/historical/
+*.parquet
+*.csv
+
+# 2. The Library Warehouse
+venv/
+lib/python*/
+bin/
+include/
+
+# 3. System Noise
+.git/
+__pycache__/
+*.pyc
+.DS_Store
+data/logs/

@@ -1,0 +1,27 @@
+# Development Dependencies for Phase 8 CI/CD
+# Install with: pip install -r requirements-dev.txt
+
+# Core testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.0.0
+pytest-xdist>=3.0.0  # Parallel testing
+pytest-timeout>=2.1.0  # Test timeouts
+
+# Mocking
+pytest-mock>=3.10.0
+
+# Configuration
+pydantic-settings>=2.0.0  # Phase 7 production settings
+
+# Optional: Enhanced testing
+pytest-benchmark>=4.0.0  # Performance benchmarking
+pytest-repeat>=0.9.0  # Repeat tests for flakiness detection
+
+# Code quality
+black>=23.0.0  # Code formatting
+flake8>=6.0.0  # Linting
+mypy>=1.0.0  # Type checking
+
+# Documentation
+sphinx>=6.0.0  # Documentation generation

@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-02-15T21:04:02.446147",
+  "reason": "Connection failures (3) exceeded threshold (3)",
+  "state": "HALTED",
+  "drawdown_pct": 0.0,
+  "peak_portfolio_value": 0.0,
+  "current_portfolio_value": 0.0,
+  "connection_failure_count": 3,
+  "events": [
+    {
+      "timestamp": "2026-02-15T21:04:02.446043",
+      "event_type": "CONNECTION_FAILURE",
+      "state_before": "OPERATIONAL",
+      "state_after": "CRITICAL",
+      "drawdown_pct": null,
+      "connection_failures": 3,
+      "message": "Connection failures (3) exceeded threshold (3)"
+    },
+    {
+      "timestamp": "2026-02-15T21:04:02.446078",
+      "event_type": "STATE_TRANSITION",
+      "state_before": "OPERATIONAL",
+      "state_after": "CRITICAL",
+      "drawdown_pct": null,
+      "connection_failures": null,
+      "message": "Connection failures (3) exceeded threshold (3)"
+    },
+    {
+      "timestamp": "2026-02-15T21:04:02.446082",
+      "event_type": "MANUAL_HALT",
+      "state_before": "CRITICAL",
+      "state_after": "HALTED",
+      "drawdown_pct": 0.0,
+      "connection_failures": 3,
+      "message": "EMERGENCY HALT: Connection failures (3) exceeded threshold (3)"
+    },
+    {
+      "timestamp": "2026-02-15T21:04:02.446144",
+      "event_type": "STATE_TRANSITION",
+      "state_before": "CRITICAL",
+      "state_after": "HALTED",
+      "drawdown_pct": null,
+      "connection_failures": null,
+      "message": "EMERGENCY HALT: Connection failures (3) exceeded threshold (3)"
+    }
+  ]
+}
